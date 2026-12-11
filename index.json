@@ -131,7 +131,7 @@
         "linux": "org.telegram.desktop",
         "macos": "telegram-desktop"
       },
-      "upstream_version": "v7.5.2"
+      "upstream_version": "v7.5.3"
     },
     {
       "id": "slack",
