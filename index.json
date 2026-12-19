@@ -81,7 +81,7 @@
         "linux": "com.brave.Browser",
         "macos": "brave-browser"
       },
-      "upstream_version": "v1.101.66"
+      "upstream_version": "v1.101.67"
     },
     {
       "id": "obsidian",
