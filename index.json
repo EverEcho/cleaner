@@ -40,7 +40,7 @@
         "linux": "io.dbeaver.DBeaverCommunity",
         "macos": "dbeaver-community"
       },
-      "upstream_version": "26.3.0"
+      "upstream_version": "26.3.1"
     },
     {
       "id": "postman",
@@ -192,7 +192,7 @@
         "linux": "fr.handbrake.ghb",
         "macos": "handbrake-app"
       },
-      "upstream_version": "1.11.2"
+      "upstream_version": "1.12.0"
     },
     {
       "id": "blender",
