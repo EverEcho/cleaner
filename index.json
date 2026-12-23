@@ -81,7 +81,7 @@
         "linux": "com.brave.Browser",
         "macos": "brave-browser"
       },
-      "upstream_version": "v1.101.67"
+      "upstream_version": "v1.101.68"
     },
     {
       "id": "obsidian",
@@ -131,7 +131,7 @@
         "linux": "org.telegram.desktop",
         "macos": "telegram-desktop"
       },
-      "upstream_version": "v7.5.3"
+      "upstream_version": "v7.5.4"
     },
     {
       "id": "slack",
