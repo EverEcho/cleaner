@@ -131,7 +131,7 @@
         "linux": "org.telegram.desktop",
         "macos": "telegram-desktop"
       },
-      "upstream_version": "v7.5.4"
+      "upstream_version": "v7.6.0"
     },
     {
       "id": "slack",
@@ -181,7 +181,7 @@
         "linux": "com.obsproject.Studio",
         "macos": "obs"
       },
-      "upstream_version": "33.0.3"
+      "upstream_version": "33.1.0"
     },
     {
       "id": "handbrake",
